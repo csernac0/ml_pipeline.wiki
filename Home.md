@@ -8,7 +8,8 @@ This project contains the needed classes to run a machine learning pipeline. The
 * Model training - `training.py`
 * Model evaluation - `evaluation.py`
 
-The modules are programmed in classes which facilitates code reuse. For example, in this project two pipelines were created, one for training and the other for individual observation evaluation, both pipelines use the same functions except that the second one is given the id of the observation to be evaluated as a parameter.
+Each module previously described was programmed in classes, which facilitates the reusability of the code. 
+For example, in this project two pipelines were created, one for initial training and the other for evaluating individual observations, both pipelines use the same functions but the second pipeline is given the id of the observation to be evaluated as a parameter.
 
 
 ## Folder structure 
