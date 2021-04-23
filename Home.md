@@ -1,6 +1,7 @@
-![](https://github.com/csernac0/ml_pipeline/blob/main/img/flow_diagram.jpeg)
+# Pipeline flow
 
-# Folder structure 
+
+## Folder structure 
 
 ```bash
 $ tree
@@ -10,7 +11,7 @@ $ tree
 │   ├── README.md
 │   ├── df_processed_test.csv # created after processing step
 │   ├── df_processed_train.csv # created after processing step
-│   └── train.csv # created during extraction step
+│   └── train.csv # created during the extraction step
 ├── index_ml_pipeline.py # main pipeline 
 ├── individual_pred_pipeline.py # individual eval pipeline
 ├── obj
