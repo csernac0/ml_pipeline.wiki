@@ -1,6 +1,7 @@
 # Folder structure 
 
 ```bash
+$ tree
 .
 ├── README.md
 ├── data
