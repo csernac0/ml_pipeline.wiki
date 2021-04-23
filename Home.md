@@ -1,4 +1,4 @@
-
+![](https://github.com/csernac0/ml_pipeline/blob/main/img/flow_diagram.jpeg)
 
 # Folder structure 
 
