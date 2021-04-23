@@ -1,4 +1,14 @@
-# Pipeline flow
+# Pipeline description
+
+This project contains the needed classes to run a machine learning pipeline. The involved components are:
+
+* Login Kaggle API - `credentials.py`
+* Data extraction - `extraction.py`
+* Data processing -  `processing.py`
+* Model training - `training.py`
+* Model evaluation - `evaluation.py`
+
+The modules are programmed in classes which facilitates code reuse. For example, in this project two pipelines were created, one for training and the other for individual observation evaluation, both pipelines use the same functions except that the second one is given the id of the observation to be evaluated as a parameter.
 
 
 ## Folder structure 
