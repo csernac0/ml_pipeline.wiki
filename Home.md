@@ -28,6 +28,7 @@ $ tree
 ├── individual_pred_pipeline.py # individual eval pipeline
 ├── obj
 │   ├── README.md
+│   ├── competition_config.json # configuration file to set features, objective variable and competition to use
 │   ├── encode_categorical.p # encoding model for categorical, single prediction pipeline will use it 
                              # generated during the processing step
 │   ├── impute_numerical.p # impute model for numerical (nan values)
