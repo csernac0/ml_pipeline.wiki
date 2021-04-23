@@ -10,7 +10,7 @@ $ tree
 │   ├── df_processed_train.csv # created after processing step
 │   └── train.csv # created during extraction step
 ├── index_ml_pipeline.py # main pipeline 
-├── individual_pred_pipeline.py # created after processing step
+├── individual_pred_pipeline.py # individual eval pipeline
 ├── obj
 │   ├── README.md
 │   ├── encode_categorical.p # encoding model for categorical, single prediction pipeline will use it 
@@ -21,9 +21,9 @@ $ tree
 │   └── train_metrics.csv # metrics on the train set using model.p
 ├── requirements.txt # libraries for python 3.8
 └── src
-    ├── credentials.py # create a required file 
-    ├── eval.py # create 
-    ├── extraction.py # 
-    ├── processing.py
-    └── train.py
+    ├── credentials.py # create a kaggle required credentials file in ~/.kaggle/kaggle.json
+    ├── eval.py # evaluate model in a test set
+    ├── extraction.py # download kaggle competition files
+    ├── processing.py # data preprocessing (categorical treatment, numerical imputation, split set)
+    └── train.py # train model
 ```
